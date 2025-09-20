@@ -1,0 +1,6 @@
+# Sistema / temporales
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
